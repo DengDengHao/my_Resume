@@ -1,0 +1,121 @@
+{
+  "basic": {
+    "name": "张三",
+    "title": "全栈开发工程师",
+    "tagline": "用代码创造优雅的数字体验",
+    "bio": "拥有5年软件开发经验的全栈工程师，专注于构建高性能、用户友好的Web应用。热衷于探索前沿技术，追求代码的简洁与优雅。相信技术的力量可以让世界变得更好。",
+    "avatar": "/static/images/avatar.svg",
+    "email": "zhangsan@example.com",
+    "location": "中国·北京",
+    "social": {
+      "github": "https://github.com/zhangsan",
+      "linkedin": "https://linkedin.com/in/zhangsan",
+      "twitter": "https://twitter.com/zhangsan"
+    }
+  },
+  "skills": [
+    {
+      "category": "编程语言",
+      "tags": ["Python", "JavaScript", "TypeScript", "Go", "Rust"]
+    },
+    {
+      "category": "前端技术",
+      "tags": ["React", "Vue.js", "HTML5/CSS3", "Tailwind CSS", "Next.js"]
+    },
+    {
+      "category": "后端框架",
+      "tags": ["FastAPI", "Django", "Flask", "Node.js", "gRPC"]
+    },
+    {
+      "category": "数据库与基础设施",
+      "tags": ["PostgreSQL", "Redis", "MongoDB", "Docker", "Kubernetes", "AWS"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "某科技有限公司",
+      "role": "高级全栈开发工程师",
+      "period": "2023.03 - 至今",
+      "description": "负责核心业务平台的架构设计与开发，主导微服务化改造，将系统响应速度提升40%。带领5人团队完成多个关键项目的交付。",
+      "highlights": ["微服务架构设计", "性能优化40%", "团队管理"]
+    },
+    {
+      "company": "某互联网公司",
+      "role": "全栈开发工程师",
+      "period": "2021.06 - 2023.02",
+      "description": "参与电商平台的开发与维护，负责订单系统和支付模块的设计与实现。优化数据库查询性能，日均处理订单量提升至50万+。",
+      "highlights": ["订单系统", "支付模块", "数据库优化"]
+    },
+    {
+      "company": "某创业公司",
+      "role": "初级开发工程师",
+      "period": "2019.07 - 2021.05",
+      "description": "作为早期成员参与产品从0到1的开发，独立完成后台管理系统和RESTful API的设计与实现。",
+      "highlights": ["从0到1", "API设计", "后台管理系统"]
+    }
+  ],
+  "education": [
+    {
+      "school": "某大学",
+      "degree": "计算机科学与技术 · 硕士",
+      "period": "2017 - 2019",
+      "description": "研究方向为分布式系统与云计算，发表SCI论文2篇。"
+    },
+    {
+      "school": "某大学",
+      "degree": "软件工程 · 学士",
+      "period": "2013 - 2017",
+      "description": "GPA 3.8/4.0，获国家奖学金，ACM竞赛省级一等奖。"
+    }
+  ],
+  "projects": [
+    {
+      "name": "智能数据分析平台",
+      "description": "基于AI的企业级数据分析平台，支持自然语言查询、自动生成可视化报表，服务超过200家企业客户。",
+      "tags": ["Python", "React", "AI/ML", "PostgreSQL"],
+      "link": "https://github.com/zhangsan/data-platform",
+      "image": null
+    },
+    {
+      "name": "高性能API网关",
+      "description": "基于Go开发的轻量级API网关，支持限流、熔断、负载均衡等功能，QPS达到10万+。",
+      "tags": ["Go", "gRPC", "Redis", "Docker"],
+      "link": "https://github.com/zhangsan/api-gateway",
+      "image": null
+    },
+    {
+      "name": "开源组件库",
+      "description": "面向企业级应用的React组件库，包含50+高质量组件，GitHub Stars 2000+。",
+      "tags": ["React", "TypeScript", "Storybook"],
+      "link": "https://github.com/zhangsan/ui-components",
+      "image": null
+    },
+    {
+      "name": "实时协作文档",
+      "description": "支持多人实时协作的在线文档编辑器，基于CRDT算法实现无冲突并发编辑。",
+      "tags": ["TypeScript", "WebSocket", "CRDT", "Vue.js"],
+      "link": "https://github.com/zhangsan/collab-doc",
+      "image": null
+    }
+  ],
+  "blog": [
+    {
+      "title": "构建高可用微服务架构的实践与思考",
+      "date": "2024-12-15",
+      "summary": "分享在实际项目中落地微服务架构的经验，包括服务拆分策略、通信机制选择、以及容错设计的最佳实践。",
+      "link": "#"
+    },
+    {
+      "title": "Python异步编程深度解析",
+      "date": "2024-10-08",
+      "summary": "从协程原理到asyncio实战，全面解析Python异步编程的核心概念与高级用法。",
+      "link": "#"
+    },
+    {
+      "title": "从零搭建CI/CD流水线",
+      "date": "2024-08-20",
+      "summary": "基于GitHub Actions搭建自动化部署流水线，涵盖测试、构建、部署全流程。",
+      "link": "#"
+    }
+  ]
+}
